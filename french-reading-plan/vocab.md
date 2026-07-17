@@ -378,3 +378,22 @@
 | avoir faim | to be hungry | ✅ Known |
 | le repas | meal | ✅ Known |
 | mériter | to deserve | ✅ Known |
+
+## Lesson 16 — "Une maison très animée"
+| French | English | Status |
+|--------|---------|--------|
+| animé(e) | lively, bustling | 📝 Newly learned |
+| le salon | living room | ✅ Known |
+| le journal | newspaper | ✅ Known |
+| concentré(e) | focused, concentrated | ✅ Known |
+| le devoir | homework | ✅ Known |
+| la soupe | soup | ✅ Known |
+| se répandre | to spread | 📝 Newly learned |
+| le courriel | email | 📝 Newly learned |
+| la semaine | week | 📝 Newly learned |
+| dehors | outside | ✅ Known |
+| courir | to run | ✅ Known |
+| grimper | to climb | 📝 Newly learned |
+| échapper à | to escape from | 📝 Newly learned |
+| s'activer | to busy oneself | ✅ Known |
+| chaleureux (-euse) | warm, cozy | 📝 Newly learned |

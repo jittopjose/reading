@@ -108,3 +108,10 @@
 - **Grammar covered:** Le passé récent (venir de + infinitive)
 - **Learner's unknown words:** "raccrocher" (1 word)
 - **Assessment:** Excellent! Only 1 unknown word. Consistently strong comprehension in this sweet spot. Moving to **le présent continu / progressif** in Lesson 16.
+
+## Lesson 16 — 2026-07-16
+- **Passage:** "Une maison très animée" (busy household — présent continu)
+- **Text length:** ~240 words ✅
+- **Grammar covered:** Le présent continu (être en train de + infinitive)
+- **Learner's unknown words:** "animée", "tomber", "se répandre", "courriel", "semaine", "grimper", "échapper", "chaleureuse" (8 words)
+- **Assessment:** 8 words, highest since resetting to ≤250 words. Passage vocabulary was too dense. Simplify vocab in Lesson 17. Moving to **le conditionnel présent** in Lesson 17.

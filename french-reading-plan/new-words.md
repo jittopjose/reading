@@ -146,3 +146,18 @@ Use this file to review new words you've encountered in each lesson.
 | # | French | English | Example from passage |
 |---|--------|---------|---------------------|
 | 1 | **raccrocher** | to hang up (the phone) | *Nous venons de **raccrocher** parce que je dois ouvrir la porte.* |
+
+---
+
+## Lesson 16 — "Une maison très animée"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **animé(e)** | lively, bustling | *une **maison** très **animée*** |
+| 2 | **tomber** | to fall | *le soir commence à **tomber*** |
+| 3 | **se répandre** | to spread | *L'odeur de la soupe commence à **se répandre**.* |
+| 4 | **le courriel** | email | *Je suis en train d'écrire un **courriel**.* |
+| 5 | **la semaine** | week | *pour lui raconter ma **semaine*** |
+| 6 | **grimper** | to climb | *Le chat **est en train de grimper** sur un arbre.* |
+| 7 | **échapper à** | to escape from | *pour lui **échapper**.* |
+| 8 | **chaleureux (-euse)** | warm, cozy | *J'aime cette ambiance **chaleureuse**.* |
