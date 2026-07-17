@@ -1,0 +1,73 @@
+# Progress Log
+
+## Lesson 1 — 2026-07-16
+- **Passage:** "Une journée typique" (everyday life)
+- **Text length:** ~200 words
+- **Grammar covered:** Les verbes pronominaux (reflexive verbs)
+- **Learner's unknown words:** None — all understood
+- **Assessment:** A2 baseline confirmed. Ready for slight difficulty increase next lesson.
+
+## Lesson 2 — 2026-07-16
+- **Passage:** "Un souvenir d'enfance" (childhood memory — passé composé)
+- **Text length:** ~200 words
+- **Grammar covered:** Le passé composé avec "avoir"
+- **Learner's unknown words:** "à cet âge-là" (1 word)
+- **Assessment:** Almost everything understood. Ready for moderate difficulty increase.
+
+## Lesson 3 — 2026-07-16
+- **Passage:** "Un week-end à la montagne" (mountain trip — passé composé with être)
+- **Text length:** ~230 words
+- **Grammar covered:** Le passé composé avec "être" (DR & MRS VANDERTRAMP)
+- **Learner's unknown words:** "chalet", "sommet", "faune", "flore" (4 words)
+- **Assessment:** 4 unknown words, all nouns (nature/themed). Reading comprehension strong. Increase complexity in Lesson 4.
+
+## Lesson 4 — 2026-07-16
+- **Passage:** "Mon enfance à la campagne" (childhood in countryside — imparfait)
+- **Text length:** ~250 words
+- **Grammar covered:** L'imparfait (vs passé composé)
+- **Learner's unknown words:** "soin", "remplissait", "ramené", "garder" (4 words)
+- **Assessment:** 4 unknown words. Mixed verb forms. Ready for next tense — futur proche.
+
+## Lesson 5 — 2026-07-16
+- **Passage:** "Les projets de Sophie" (future plans — futur proche)
+- **Text length:** ~270 words
+- **Grammar covered:** Le futur proche (aller + infinitive)
+- **Learner's unknown words:** "suivre", "formation", "soins", "évoluer" (4 words)
+- **Assessment:** 4 unknown words, mix of verb and noun. Moving to pronoms COD in Lesson 6.
+
+## Lesson 6 — 2026-07-16
+- **Passage:** "La recette secrète de grand-mère" (cooking — pronoms COD)
+- **Text length:** ~270 words
+- **Grammar covered:** Les pronoms COD + past participle agreement
+- **Learner's unknown words:** "avec soin", "dés", "de retour à la maison", "chauffer", "faire revenir", "dorés" (6 items)
+- **Note:** "soin" appeared in Lesson 4 (prendre soin) but wasn't recognized in "avec soin". Complex sentence "j'y ai fait revenir" indicates "y" needs attention.
+- **Assessment:** 6 items, including a difficult sentence. Moving to **le pronom "y"** in Lesson 7.
+
+## Lesson 7 — 2026-07-16
+- **Passage:** "Mon café préféré" (favorite café — pronom "y")
+- **Text length:** ~280 words
+- **Grammar covered:** Le pronom "y" (replaces à + thing/place)
+- **Learner's unknown words:** "terrasse", "à l'arrière" (2 words)
+- **Assessment:** Only 2 unknown words. Comprehension improving. Ready for pronoms COI in Lesson 8.
+
+## Lesson 8 — 2026-07-16
+- **Passage:** "Le cadeau parfait" (gift — pronoms COI)
+- **Text length:** ~290 words
+- **Grammar covered:** Les pronoms COI (me, te, lui, nous, vous, leur)
+- **Learner's unknown words:** "acoustique", "accords de base", "placer", "doigts" (4 words)
+- **Assessment:** 4 words, all music/guitar specific. Moving to **futur simple** in Lesson 9.
+
+## Lesson 9 — 2026-07-16
+- **Passage:** "Dans dix ans" (future life — futur simple)
+- **Text length:** ~300 words ❌ (exceeded agreed 250 cap)
+- **Grammar covered:** Le futur simple (irregular stems)
+- **Learner's unknown words:** "prédire", "avenir", "bâtiments", "écologiques", "occasion", "retraite", "amitié" (7 words)
+- **Assessment:** 7 unknown words — highest so far. Text was too long and vocabulary too ambitious.
+- **Adjustment:** Reset to **≤250 words max**. Will maintain this until learner requests increase.
+
+## Lesson 10 — 2026-07-16
+- **Passage:** "La ville ou la campagne ?" (comparison — comparatif)
+- **Text length:** ~240 words ✅
+- **Grammar covered:** Le comparatif (plus/moins/aussi... que)
+- **Learner's unknown words:** "goûts", "rendre visite", "pourtant", "s'entendent" (4 words)
+- **Assessment:** 4 words — back to normal range with shorter text. Comprehension good. Ready for Lesson 11.

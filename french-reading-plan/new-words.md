@@ -1,0 +1,102 @@
+# Words I Learned (reported as unknown on first read)
+
+Use this file to review new words you've encountered in each lesson.
+
+---
+
+## Lesson 2 — "Un souvenir d'enfance"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **à cet âge-là** | at that age | *Je ne l'ai pas bien comprise **à cet âge-là**.* |
+
+---
+
+## Lesson 3 — "Un week-end à la montagne"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **le chalet** | chalet, mountain house | *Quand nous sommes arrivés au **chalet**, il faisait déjà nuit.* |
+| 2 | **le sommet** | summit, top | *Nous sommes montés au **sommet** de la montagne.* |
+| 3 | **la faune** | wildlife (animals) | *un guide qui nous a parlé de la **faune** et de la flore* |
+| 4 | **la flore** | plant life | *un guide qui nous a parlé de la faune et de la **flore*** |
+
+---
+
+## Lesson 4 — "Mon enfance à la campagne"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **le soin** (prendre soin de) | care (to take care of) | *Il m'apprenait à planter des légumes et à **prendre soin** des plantes.* |
+| 2 | **remplissait** | filled (imperfect) | *l'odeur du pain chaud **remplissait** toute la maison.* |
+| 3 | **ramené** | brought back | *Je l'**ai ramené** à la maison.* |
+| 4 | **garder** | to keep | *Mes grands-parents ont accepté de le **garder**.* |
+
+---
+
+## Lesson 5 — "Les projets de Sophie"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **suivre** | to follow / to take (a course) | *Elle va **suivre** une formation en soins palliatifs.* |
+| 2 | **la formation** | training, course | *Elle va suivre une **formation** en soins palliatifs.* |
+| 3 | **les soins** (m) | care (medical) | *une formation en **soins** palliatifs* |
+| 4 | **évoluer** | to evolve, progress | *Sophie espère que cela va l'aider à **évoluer** dans sa carrière.* |
+
+---
+
+## Lesson 6 — "La recette secrète de grand-mère"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **avec soin** | with care | *Je les ai choisis **avec soin**.* |
+| 2 | **le dé (pl. dés)** | dice, cube (cooking) | *coupés en petits **dés*** |
+| 3 | **de retour à la maison** | back home | **De retour à la maison**, j'ai préparé les légumes.* |
+| 4 | **chauffer** | to heat | *j'ai fait **chauffer** l'huile* |
+| 5 | **faire revenir** | to sauté | *J'y ai fait **revenir** les oignons.* |
+| 6 | **doré** | golden (browned) | *Quand ils étaient **dorés**...* |
+
+---
+
+## Lesson 7 — "Mon café préféré"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **la terrasse** | patio, terrace | *Il y a une petite **terrasse** à l'arrière.* |
+| 2 | **à l'arrière** | at the back | *Il y a une petite terrasse **à l'arrière**.* |
+
+---
+
+## Lesson 8 — "Le cadeau parfait"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **acoustique** | acoustic | *Il m'a recommandé une guitare **acoustique**.* |
+| 2 | **l'accord de base** (m) | basic chord | *Son professeur lui apprend les **accords de base**.* |
+| 3 | **placer** | to place, to put | *Il lui montre comment **placer** ses doigts.* |
+| 4 | **le doigt** | finger | *comment placer ses **doigts*** |
+
+---
+
+## Lesson 9 — "Dans dix ans"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **prédire** | to predict | *Je ne peux pas **prédire** l'avenir.* |
+| 2 | **l'avenir** (m) | the future | *Je ne peux pas prédire **l'avenir**.* |
+| 3 | **le bâtiment** | building | *Je dessinerai des maisons et des **bâtiments** écologiques.* |
+| 4 | **écologique** | ecological, eco-friendly | *des bâtiments **écologiques*** |
+| 5 | **l'occasion** (f) | opportunity | *j'aurai **l'occasion** de voyager* |
+| 6 | **la retraite** | retirement | *Mes parents seront à **la retraite**.* |
+| 7 | **l'amitié** (f) | friendship | *l'**amitié**, la famille et le temps passé* |
+
+---
+
+## Lesson 10 — "La ville ou la campagne ?"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **le goût** | taste, preference | *Ils ont des **goûts** très différents.* |
+| 2 | **rendre visite à** | to visit (someone) | *Marie est allée **rendre visite** à Paul.* |
+| 3 | **pourtant** | however, yet | ***Pourtant**, ils s'entendent très bien.* |
+| 4 | **s'entendre** | to get along | *ils **s'entendent** très bien.* |
