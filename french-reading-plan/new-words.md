@@ -109,3 +109,24 @@ Use this file to review new words you've encountered in each lesson.
 |---|--------|---------|---------------------|
 | 1 | **garder** | to keep | *Karim est le genre d'ami **qu'on garde** toute sa vie.* |
 | 2 | **chanceux** | lucky | *Je suis **chanceux** de l'avoir rencontré.* |
+
+---
+
+## Lesson 12 — "Les conseils du médecin"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **suivre** (suivez) | to follow | ***Suivez** ces règles simples.* |
+| 2 | **éteindre** (éteignez) | to turn off | ***Éteignez** votre téléphone.* |
+| 3 | **équilibré** | balanced | *mangez **équilibré*** |
+| 4 | **éviter** (évitez) | to avoid | ***Évitez** le café après seize heures.* |
+| 5 | **en pleine forme** | in great shape | *elle se sent **en pleine forme**.* |
+
+---
+
+## Lesson 13 — "Les meilleures choses de ma ville"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **savoureux** | tasty, flavorful | *Les plats y sont les plus **savoureux**.* |
+| 2 | **la rue commerçante** | shopping street | *C'est la plus longue **rue commerçante** d'Europe !* |

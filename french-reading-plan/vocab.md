@@ -288,3 +288,54 @@
 | le genre | kind, type | ✅ Known |
 | chanceux (-euse) | lucky | 📝 Newly learned |
 | garder | to keep | 📝 Newly learned (re-encountered) |
+
+## Lesson 12 — "Les conseils du médecin"
+| French | English | Status |
+|--------|---------|--------|
+| le sommeil | sleep | ✅ Known |
+| fatigué(e) | tired | ✅ Known |
+| tout le temps | all the time | ✅ Known |
+| le conseil | advice | ✅ Known |
+| la règle | rule | ✅ Known |
+| simple | simple | ✅ Known |
+| éteindre | to turn off | 📝 Newly learned |
+| la lumière | light | ✅ Known |
+| bleu(e) | blue | ✅ Known |
+| empêcher | to prevent | ✅ Known |
+| l'exercice (m) | exercise | ✅ Known |
+| régulièrement | regularly | ✅ Known |
+| marcher | to walk | ✅ Known |
+| boire | to drink | ✅ Known |
+| assez de | enough | ✅ Known |
+| équilibré(e) | balanced | 📝 Newly learned |
+| éviter | to avoid | 📝 Newly learned |
+| se détendre | to relax | ✅ Known |
+| doux (douce) | soft, gentle | ✅ Known |
+| le repos | rest | ✅ Known |
+| prendre l'air | to get fresh air | ✅ Known |
+| la santé | health | ✅ Known |
+| en pleine forme | in great shape | 📝 Newly learned |
+
+## Lesson 13 — "Les meilleures choses de ma ville"
+| French | English | Status |
+|--------|---------|--------|
+| l'une des | one of the | ✅ Known |
+| à mon avis | in my opinion | ✅ Known |
+| savoureux (-euse) | tasty, flavorful | 📝 Newly learned |
+| le prix | price | ✅ Known |
+| le centre-ville | city center | ✅ Known |
+| le parc | park | ✅ Known |
+| se promener | to take a walk | ✅ Known |
+| le lieu | place, location | ✅ Known |
+| fréquenté | busy, popular | ✅ Known |
+| la rue | street | ✅ Known |
+| commerçant(e) | shopping, commercial | 📝 Newly learned |
+| l'Europe (f) | Europe | ✅ Known |
+| la boutique | shop, boutique | ✅ Known |
+| le monument | monument | ✅ Known |
+| connu(e) | well-known, famous | ✅ Known |
+| le spectacle | show, sight | ✅ Known |
+| impressionnant | impressive | ✅ Known |
+| se refléter | to be reflected | ✅ Known |
+| fier (fière) | proud | ✅ Known |
+| la qualité de vie | quality of life | ✅ Known |

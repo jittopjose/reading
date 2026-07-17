@@ -79,3 +79,18 @@
 - **Learner's unknown words:** "garde", "chanceux" (2 words)
 - **Note:** "garder" was first encountered in Lesson 4 — shows need for more repetition of past vocab.
 - **Assessment:** Only 2 unknown words. Moving to **l'impératif** in Lesson 12.
+
+## Lesson 12 — 2026-07-16
+- **Passage:** "Les conseils du médecin" (doctor advice — impératif)
+- **Text length:** ~240 words ✅
+- **Grammar covered:** L'impératif (affirmative and negative, reflexive verbs)
+- **Learner's unknown words:** "suivez", "éteignez", "équilibré", "évitez", "pleine forme" (5 words)
+- **Note:** "suivre" already covered in Lesson 5 — still not recognized in conjugated form. Needs more verb form recognition.
+- **Assessment:** 5 words, including conjugated forms of known verbs. Moving to **le superlatif** in Lesson 13.
+
+## Lesson 13 — 2026-07-16
+- **Passage:** "Les meilleures choses de ma ville" (Bordeaux — superlatif)
+- **Text length:** ~240 words ✅
+- **Grammar covered:** Le superlatif (le plus/moins, le/la meilleur)
+- **Learner's unknown words:** "savoureux", "rue commerçante" (2 words)
+- **Assessment:** Excellent! Only 2 unknown words. The shorter text (240 words) is highly appropriate. Moving to **le pronom "en"** in Lesson 14.
