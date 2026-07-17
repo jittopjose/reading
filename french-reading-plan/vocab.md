@@ -339,3 +339,25 @@
 | se refléter | to be reflected | ✅ Known |
 | fier (fière) | proud | ✅ Known |
 | la qualité de vie | quality of life | ✅ Known |
+
+## Lesson 14 — "Préparer une tarte aux pommes"
+| French | English | Status |
+|--------|---------|--------|
+| la tarte aux pommes | apple tart | ✅ Known |
+| le dessert | dessert | ✅ Known |
+| l'ingrédient (m) | ingredient | ✅ Known |
+| il me faut | I need | ✅ Known |
+| seulement | only | ✅ Known |
+| demander | to require, request | ✅ Known |
+| le marchand | merchant, seller | ✅ Known |
+| la barquette | small tray | ✅ Known |
+| la préparation | preparation | ✅ Known |
+| la farine | flour | 📝 Newly learned |
+| la pâte | dough, pastry | ✅ Known |
+| le placard | cupboard | ✅ Known |
+| mettre de côté | to set aside | ✅ Known |
+| cuire | to bake, cook | ✅ Known |
+| le four | oven | ✅ Known |
+| sentir | to smell | ✅ Known |
+| la part | slice, portion | ✅ Known |
+| la glace | ice cream | ✅ Known |

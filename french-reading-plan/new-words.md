@@ -130,3 +130,11 @@ Use this file to review new words you've encountered in each lesson.
 |---|--------|---------|---------------------|
 | 1 | **savoureux** | tasty, flavorful | *Les plats y sont les plus **savoureux**.* |
 | 2 | **la rue commerçante** | shopping street | *C'est la plus longue **rue commerçante** d'Europe !* |
+
+---
+
+## Lesson 14 — "Préparer une tarte aux pommes"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **la farine** | flour | *Il me faut de la **farine** et du beurre pour la pâte.* |

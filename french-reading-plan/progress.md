@@ -94,3 +94,10 @@
 - **Grammar covered:** Le superlatif (le plus/moins, le/la meilleur)
 - **Learner's unknown words:** "savoureux", "rue commerçante" (2 words)
 - **Assessment:** Excellent! Only 2 unknown words. The shorter text (240 words) is highly appropriate. Moving to **le pronom "en"** in Lesson 14.
+
+## Lesson 14 — 2026-07-16
+- **Passage:** "Préparer une tarte aux pommes" (cooking — pronom "en")
+- **Text length:** ~235 words ✅
+- **Grammar covered:** Le pronom "en" (replaces de + noun / quantity / numbers)
+- **Learner's unknown words:** "farine" (1 word)
+- **Assessment:** Phenomonal. Only 1 unknown word. 235-240 words is definitely the optimal baseline for now. Moving to **le passé récent** in Lesson 15.
