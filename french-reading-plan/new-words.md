@@ -100,3 +100,12 @@ Use this file to review new words you've encountered in each lesson.
 | 2 | **rendre visite à** | to visit (someone) | *Marie est allée **rendre visite** à Paul.* |
 | 3 | **pourtant** | however, yet | ***Pourtant**, ils s'entendent très bien.* |
 | 4 | **s'entendre** | to get along | *ils **s'entendent** très bien.* |
+
+---
+
+## Lesson 11 — "Mon meilleur ami"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **garder** | to keep | *Karim est le genre d'ami **qu'on garde** toute sa vie.* |
+| 2 | **chanceux** | lucky | *Je suis **chanceux** de l'avoir rencontré.* |

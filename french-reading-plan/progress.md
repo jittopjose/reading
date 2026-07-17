@@ -71,3 +71,11 @@
 - **Grammar covered:** Le comparatif (plus/moins/aussi... que)
 - **Learner's unknown words:** "goûts", "rendre visite", "pourtant", "s'entendent" (4 words)
 - **Assessment:** 4 words — back to normal range with shorter text. Comprehension good. Ready for Lesson 11.
+
+## Lesson 11 — 2026-07-16
+- **Passage:** "Mon meilleur ami" (friendship — pronoms relatifs qui/que/où)
+- **Text length:** ~240 words ✅
+- **Grammar covered:** Les pronoms relatifs "qui", "que", "où"
+- **Learner's unknown words:** "garde", "chanceux" (2 words)
+- **Note:** "garder" was first encountered in Lesson 4 — shows need for more repetition of past vocab.
+- **Assessment:** Only 2 unknown words. Moving to **l'impératif** in Lesson 12.

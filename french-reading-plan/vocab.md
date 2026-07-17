@@ -268,3 +268,23 @@
 | patient | patient | ✅ Known |
 | courageux (-euse) | brave, courageous | ✅ Known |
 | être d'accord | to agree | ✅ Known |
+
+## Lesson 11 — "Mon meilleur ami"
+| French | English | Status |
+|--------|---------|--------|
+| apprécier | to appreciate, like | ✅ Known |
+| énormément | enormously, a lot | ✅ Known |
+| se rencontrer | to meet (each other) | ✅ Known |
+| l'université (f) | university | ✅ Known |
+| utile | useful | ✅ Known |
+| l'humour (m) | humor | ✅ Known |
+| rire | to laugh | ✅ Known |
+| déménager | to move (house) | ✅ Known |
+| manquer à | to be missed by | ✅ Known |
+| l'appel (m) | call | ✅ Known |
+| durer | to last | ✅ Known |
+| rendre visite à | to visit (someone) | ✅ Known |
+| avec impatience | eagerly | ✅ Known |
+| le genre | kind, type | ✅ Known |
+| chanceux (-euse) | lucky | 📝 Newly learned |
+| garder | to keep | 📝 Newly learned (re-encountered) |
