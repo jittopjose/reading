@@ -361,3 +361,20 @@
 | sentir | to smell | ✅ Known |
 | la part | slice, portion | ✅ Known |
 | la glace | ice cream | ✅ Known |
+
+## Lesson 15 — "Une soirée bien méritée"
+| French | English | Status |
+|--------|---------|--------|
+| mérité(e) | deserved | ✅ Known |
+| la soirée | evening | ✅ Known |
+| la gare | train station | ✅ Known |
+| le taxi | taxi | ✅ Known |
+| la sauce | sauce | ✅ Known |
+| prendre des nouvelles | to check on someone, get updates | ✅ Known |
+| en route | on the way | ✅ Known |
+| raccrocher | to hang up (phone) | 📝 Newly learned |
+| la valise | suitcase | ✅ Known |
+| la faim | hunger | ✅ Known |
+| avoir faim | to be hungry | ✅ Known |
+| le repas | meal | ✅ Known |
+| mériter | to deserve | ✅ Known |

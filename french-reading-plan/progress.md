@@ -101,3 +101,10 @@
 - **Grammar covered:** Le pronom "en" (replaces de + noun / quantity / numbers)
 - **Learner's unknown words:** "farine" (1 word)
 - **Assessment:** Phenomonal. Only 1 unknown word. 235-240 words is definitely the optimal baseline for now. Moving to **le passé récent** in Lesson 15.
+
+## Lesson 15 — 2026-07-16
+- **Passage:** "Une soirée bien méritée" (returning home — passé récent)
+- **Text length:** ~235 words ✅
+- **Grammar covered:** Le passé récent (venir de + infinitive)
+- **Learner's unknown words:** "raccrocher" (1 word)
+- **Assessment:** Excellent! Only 1 unknown word. Consistently strong comprehension in this sweet spot. Moving to **le présent continu / progressif** in Lesson 16.

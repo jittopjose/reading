@@ -138,3 +138,11 @@ Use this file to review new words you've encountered in each lesson.
 | # | French | English | Example from passage |
 |---|--------|---------|---------------------|
 | 1 | **la farine** | flour | *Il me faut de la **farine** et du beurre pour la pâte.* |
+
+---
+
+## Lesson 15 — "Une soirée bien méritée"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **raccrocher** | to hang up (the phone) | *Nous venons de **raccrocher** parce que je dois ouvrir la porte.* |
