@@ -200,3 +200,14 @@ Use this file to review new words you've encountered in each lesson.
 | 5 | **la scène** | stage | *monter sur **scène*** |
 | 6 | **déçu(e)** | disappointed | *J'étais très **déçu**.* |
 | 7 | **rater** | to miss | *je n'avais jamais **raté** un de leurs concerts* |
+
+---
+
+## Lesson 21 — "Le choix du cadeau"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **le foulard** | scarf | *un **foulard** en soie* |
+| 2 | **autant** | as much | *J'adore ceux-ci **autant** que ceux-là !* |
+| 3 | **parmi** | among | ***Parmi** toutes les idées* |
+| 4 | **eu** (f. pl. **eues**) | had (past participle of avoir) | *les idées que nous avions **eues*** |

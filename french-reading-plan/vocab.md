@@ -469,3 +469,14 @@
 | vérifier | to check | ✅ Known |
 | les affaires (f) | belongings | ✅ Known |
 | attentif (-ive) | attentive, careful | ✅ Known |
+
+## Lesson 21 — "Le choix du cadeau"
+| French | English | Status |
+|--------|---------|--------|
+| le foulard | scarf | 📝 Newly learned |
+| la soie | silk | ✅ Known |
+| sourire | to smile | ✅ Known |
+| ajouter | to add | ✅ Known |
+| plaire à | to please | ✅ Known |
+| parmi | among | 📝 Newly learned |
+| parfait(e) | perfect | ✅ Known |

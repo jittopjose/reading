@@ -146,3 +146,10 @@
 - **Format change used:** Grammar before passage ✅
 - **Assessment:** 7 words. Text was too long (240w) and vocabulary was dense. User requested **< 200 words** going forward.
 - **Adjustment:** Hard cap changed to **≤200 words** in plan.md. Lesson 21 will be < 200 words.
+
+## Lesson 21 — 2026-07-16
+- **Passage:** "Le choix du cadeau" (gift choice — pronoms démonstratifs)
+- **Text length:** ~175 words ✅
+- **Grammar covered:** Les pronoms démonstratifs (celui, celle, ceux, celles)
+- **Learner's unknown words:** "foulard", "autant", "parmi", "eues" (4 words)
+- **Assessment:** 4 words — much better with shorter text. Moving to **le discours indirect** (reported speech) in Lesson 22.
