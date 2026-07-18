@@ -122,3 +122,10 @@
 - **Grammar covered:** Le conditionnel présent (would/could)
 - **Learner's unknown words:** "morceaux" (1 word)
 - **Assessment:** Excellent! Only 1 unknown word. Back to strong comprehension. Moving to **la négation** (ne... plus, rien, jamais, personne) in Lesson 18.
+
+## Lesson 18 — 2026-07-16
+- **Passage:** "Mes bonnes résolutions" (New Year's resolutions — negation)
+- **Text length:** ~235 words ✅
+- **Grammar covered:** La négation complexe (ne... plus, jamais, rien, personne)
+- **Learner's unknown words:** "grignotais", "peau" (2 words)
+- **Assessment:** Only 2 unknown words. Moving to **le subjonctif présent** (introduction) in Lesson 19.

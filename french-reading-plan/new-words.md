@@ -169,3 +169,12 @@ Use this file to review new words you've encountered in each lesson.
 | # | French | English | Example from passage |
 |---|--------|---------|---------------------|
 | 1 | **le morceau (pl. morceaux)** | piece (of music) | *J'aimerais jouer mes **morceaux** préférés.* |
+
+---
+
+## Lesson 18 — "Mes bonnes résolutions"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **grignoter** | to snack, nibble | *Je **grignotais** des biscuits devant la télévision.* |
+| 2 | **la peau** | skin | *se sentir bien dans sa **peau*** |

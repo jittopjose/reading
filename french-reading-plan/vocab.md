@@ -415,3 +415,19 @@
 | la vie | life | ✅ Known |
 | occupé(e) | busy | ✅ Known |
 | rêver | to dream | ✅ Known |
+
+## Lesson 18 — "Mes bonnes résolutions"
+| French | English | Status |
+|--------|---------|--------|
+| la résolution | resolution | ✅ Known |
+| changer | to change | ✅ Known |
+| l'habitude (f) | habit | ✅ Known |
+| mauvais(e) | bad | ✅ Known |
+| grignoter | to snack, nibble | 📝 Newly learned |
+| inutile | useless | ✅ Known |
+| fumer | to smoke | ✅ Known |
+| depuis | since / for | ✅ Known |
+| l'instant (m) | moment | ✅ Known |
+| le progrès | progress | ✅ Known |
+| la peau | skin | 📝 Newly learned |
+| se sentir bien dans sa peau | to feel good about oneself | ✅ Known |
