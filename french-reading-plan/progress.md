@@ -153,3 +153,10 @@
 - **Grammar covered:** Les pronoms démonstratifs (celui, celle, ceux, celles)
 - **Learner's unknown words:** "foulard", "autant", "parmi", "eues" (4 words)
 - **Assessment:** 4 words — much better with shorter text. Moving to **le discours indirect** (reported speech) in Lesson 22.
+
+## Lesson 22 — 2026-07-16
+- **Passage:** "Les nouvelles de Claire" (phone call — discours indirect)
+- **Text length:** ~170 words ✅
+- **Grammar covered:** Le discours indirect (reported speech — tense changes, si for questions)
+- **Learner's unknown words:** "métier" (1 word)
+- **Assessment:** Only 1 unknown word. Excellent with 170-word text. Moving to **le gérondif** (en + présent participe) in Lesson 23.

@@ -480,3 +480,14 @@
 | plaire à | to please | ✅ Known |
 | parmi | among | 📝 Newly learned |
 | parfait(e) | perfect | ✅ Known |
+
+## Lesson 22 — "Les nouvelles de Claire"
+| French | English | Status |
+|--------|---------|--------|
+| la nouvelle | news | ✅ Known |
+| emménager | to move in | ✅ Known |
+| la chambre | bedroom, room | ✅ Known |
+| peindre | to paint | ✅ Known |
+| le métier | job, profession | 📝 Newly learned |
+| si | if / whether | ✅ Known |
+| voici | here is | ✅ Known |

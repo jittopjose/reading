@@ -211,3 +211,11 @@ Use this file to review new words you've encountered in each lesson.
 | 2 | **autant** | as much | *J'adore ceux-ci **autant** que ceux-là !* |
 | 3 | **parmi** | among | ***Parmi** toutes les idées* |
 | 4 | **eu** (f. pl. **eues**) | had (past participle of avoir) | *les idées que nous avions **eues*** |
+
+---
+
+## Lesson 22 — "Les nouvelles de Claire"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **le métier** | job, profession | *elle aimait beaucoup son nouveau **métier*** |
