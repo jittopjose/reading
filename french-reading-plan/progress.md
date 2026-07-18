@@ -129,3 +129,11 @@
 - **Grammar covered:** La négation complexe (ne... plus, jamais, rien, personne)
 - **Learner's unknown words:** "grignotais", "peau" (2 words)
 - **Assessment:** Only 2 unknown words. Moving to **le subjonctif présent** (introduction) in Lesson 19.
+
+## Lesson 19 — 2026-07-16
+- **Passage:** "Les recommandations du guide" (travel — subjonctif introduction)
+- **Text length:** ~240 words ✅
+- **Grammar covered:** Le subjonctif présent (il faut que, bien que, common irregulars)
+- **Learner's unknown words:** "craint" (1 word)
+- **Format change starting Lesson 20:** Grammar section will be placed **before** the passage as requested.
+- **Assessment:** Only 1 unknown word. Ready for Lesson 20.

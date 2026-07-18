@@ -178,3 +178,11 @@ Use this file to review new words you've encountered in each lesson.
 |---|--------|---------|---------------------|
 | 1 | **grignoter** | to snack, nibble | *Je **grignotais** des biscuits devant la télévision.* |
 | 2 | **la peau** | skin | *se sentir bien dans sa **peau*** |
+
+---
+
+## Lesson 19 — "Les recommandations du guide"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **craindre** | to fear | *Elle **craint** qu'il n'y ait pas de bon restaurant.* |

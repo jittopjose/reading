@@ -431,3 +431,21 @@
 | le progrès | progress | ✅ Known |
 | la peau | skin | 📝 Newly learned |
 | se sentir bien dans sa peau | to feel good about oneself | ✅ Known |
+
+## Lesson 19 — "Les recommandations du guide"
+| French | English | Status |
+|--------|---------|--------|
+| l'agence (f) | agency | ✅ Known |
+| le départ | departure | ✅ Known |
+| le passeport | passport | ✅ Known |
+| le billet | ticket | ✅ Known |
+| à l'heure | on time | ✅ Known |
+| le vêtement | clothing | ✅ Known |
+| chaud(e) | warm, hot | ✅ Known |
+| emporter | to bring, take along | ✅ Known |
+| la marche | walk, hike | ✅ Known |
+| le séjour | stay, trip | ✅ Known |
+| inquiet (-ète) | worried | ✅ Known |
+| craindre | to fear | 📝 Newly learned |
+| détendu(e) | relaxed | ✅ Known |
+| l'aventure (f) | adventure | ✅ Known |

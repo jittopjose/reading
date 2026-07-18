@@ -15,7 +15,7 @@
 | 3 | Month 5–6 | B1 → B2 | ~400–600 words | Subjonctif, Conditionnel, Plus-que-parfait, Passive voice, Complex connectors |
 
 ## Progression Rules
-- Each lesson: 1 passage + vocabulary table + 1 grammar point
+- Each lesson: 1 grammar section **before** the passage, then passage, then vocabulary table
 - After each lesson, learner reports unknown words
 - **Text length: ≤250 words** (hard cap). Only increase when *learner* explicitly requests it.
 - Grammar complexity increases gradually based on observed gaps
