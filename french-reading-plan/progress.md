@@ -137,3 +137,12 @@
 - **Learner's unknown words:** "craint" (1 word)
 - **Format change starting Lesson 20:** Grammar section will be placed **before** the passage as requested.
 - **Assessment:** Only 1 unknown word. Ready for Lesson 20.
+
+## Lesson 20 — 2026-07-16
+- **Passage:** "Le concert raté" (missed concert — plus-que-parfait)
+- **Text length:** ~240 words ❌ (exceeded new <200 cap)
+- **Grammar covered:** Le plus-que-parfait (pluperfect)
+- **Learner's unknown words:** "assiste", "pareille", "a pu entrer", "stade", "scène", "déçu", "raté" (7 words)
+- **Format change used:** Grammar before passage ✅
+- **Assessment:** 7 words. Text was too long (240w) and vocabulary was dense. User requested **< 200 words** going forward.
+- **Adjustment:** Hard cap changed to **≤200 words** in plan.md. Lesson 21 will be < 200 words.

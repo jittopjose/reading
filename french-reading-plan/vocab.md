@@ -449,3 +449,23 @@
 | craindre | to fear | 📝 Newly learned |
 | détendu(e) | relaxed | ✅ Known |
 | l'aventure (f) | adventure | ✅ Known |
+
+## Lesson 20 — "Le concert raté"
+| French | English | Status |
+|--------|---------|--------|
+| assister à | to attend | 📝 Newly learned |
+| raté(e) | missed, failed | 📝 Newly learned |
+| prévu(e) | planned, expected | ✅ Known |
+| la salle de concert | concert hall | ✅ Known |
+| oublier | to forget | ✅ Known |
+| pareil(le) | such, similar | 📝 Newly learned |
+| le stade | stadium | 📝 Newly learned |
+| manquer | to miss | ✅ Known |
+| en direct | live | ✅ Known |
+| la scène | stage | 📝 Newly learned |
+| déçu(e) | disappointed | 📝 Newly learned |
+| rater | to miss | 📝 Newly learned |
+| se promettre | to promise oneself | ✅ Known |
+| vérifier | to check | ✅ Known |
+| les affaires (f) | belongings | ✅ Known |
+| attentif (-ive) | attentive, careful | ✅ Known |

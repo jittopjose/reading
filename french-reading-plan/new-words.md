@@ -186,3 +186,17 @@ Use this file to review new words you've encountered in each lesson.
 | # | French | English | Example from passage |
 |---|--------|---------|---------------------|
 | 1 | **craindre** | to fear | *Elle **craint** qu'il n'y ait pas de bon restaurant.* |
+
+---
+
+## Lesson 20 — "Le concert raté"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **assister à** | to attend | *j'ai **assisté** à un concert* |
+| 2 | **pareil(le)** | such, similar | *Je n'avais jamais fait une erreur **pareille**.* |
+| 3 | **pouvoir (passé composé)** | to be able to | *Il **a pu** entrer.* |
+| 4 | **le stade** | stadium | *mon frère était déjà parti pour le **stade** de foot* |
+| 5 | **la scène** | stage | *monter sur **scène*** |
+| 6 | **déçu(e)** | disappointed | *J'étais très **déçu**.* |
+| 7 | **rater** | to miss | *je n'avais jamais **raté** un de leurs concerts* |

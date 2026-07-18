@@ -17,5 +17,5 @@
 ## Progression Rules
 - Each lesson: 1 grammar section **before** the passage, then passage, then vocabulary table
 - After each lesson, learner reports unknown words
-- **Text length: ≤250 words** (hard cap). Only increase when *learner* explicitly requests it.
+- **Text length: < 200 words** (hard cap). Only increase when *learner* explicitly requests it.
 - Grammar complexity increases gradually based on observed gaps
