@@ -115,3 +115,10 @@
 - **Grammar covered:** Le présent continu (être en train de + infinitive)
 - **Learner's unknown words:** "animée", "tomber", "se répandre", "courriel", "semaine", "grimper", "échapper", "chaleureuse" (8 words)
 - **Assessment:** 8 words, highest since resetting to ≤250 words. Passage vocabulary was too dense. Simplify vocab in Lesson 17. Moving to **le conditionnel présent** in Lesson 17.
+
+## Lesson 17 — 2026-07-16
+- **Passage:** "Si j'avais plus de temps" (hypothetical — conditionnel présent)
+- **Text length:** ~235 words ✅
+- **Grammar covered:** Le conditionnel présent (would/could)
+- **Learner's unknown words:** "morceaux" (1 word)
+- **Assessment:** Excellent! Only 1 unknown word. Back to strong comprehension. Moving to **la négation** (ne... plus, rien, jamais, personne) in Lesson 18.

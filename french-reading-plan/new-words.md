@@ -161,3 +161,11 @@ Use this file to review new words you've encountered in each lesson.
 | 6 | **grimper** | to climb | *Le chat **est en train de grimper** sur un arbre.* |
 | 7 | **échapper à** | to escape from | *pour lui **échapper**.* |
 | 8 | **chaleureux (-euse)** | warm, cozy | *J'aime cette ambiance **chaleureuse**.* |
+
+---
+
+## Lesson 17 — "Si j'avais plus de temps"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **le morceau (pl. morceaux)** | piece (of music) | *J'aimerais jouer mes **morceaux** préférés.* |

@@ -397,3 +397,21 @@
 | échapper à | to escape from | 📝 Newly learned |
 | s'activer | to busy oneself | ✅ Known |
 | chaleureux (-euse) | warm, cozy | 📝 Newly learned |
+
+## Lesson 17 — "Si j'avais plus de temps"
+| French | English | Status |
+|--------|---------|--------|
+| réfléchir | to think, reflect | ✅ Known |
+| libre | free | ✅ Known |
+| le morceau (pl. morceaux) | piece (of music) | 📝 Newly learned |
+| le roman | novel | ✅ Known |
+| plutôt | rather, instead | ✅ Known |
+| génial | great, awesome | ✅ Known |
+| au moins | at least | ✅ Known |
+| avoir raison | to be right | ✅ Known |
+| commencer par | to start by | ✅ Known |
+| apprendre | to learn | ✅ Known |
+| riche | rich | ✅ Known |
+| la vie | life | ✅ Known |
+| occupé(e) | busy | ✅ Known |
+| rêver | to dream | ✅ Known |
