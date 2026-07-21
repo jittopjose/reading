@@ -286,3 +286,11 @@ Use this file to review new words you've encountered in each lesson.
 | 4 | **prudent(e)** | careful | *sois **prudent*** |
 | 5 | **le coiffeur** | hairdresser | *chez mon **coiffeur** habituel* |
 | 6 | **pratique** (+ de + inf.) | practical (to do) | *il est **pratique** de faire faire* |
+
+---
+
+## Lesson 29 — "La fête surprise"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **la boisson** | drink | *acheter des **boissons*** |

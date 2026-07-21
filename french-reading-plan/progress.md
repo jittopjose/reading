@@ -204,3 +204,10 @@
 - **Grammar covered:** Faire + infinitif (le causatif)
 - **Learner's unknown words:** "emmenée", "prêté", "pneus", "prudent", "coiffeur", "pratique de" (6 words)
 - **Assessment:** 6 words, all concrete nouns/verbs related to cars/repairs. Moving to **les indéfinis** (quelqu'un, quelque chose, chaque, etc.) in Lesson 29.
+
+## Lesson 29 — 2026-07-16
+- **Passage:** "La fête surprise" (Julie's party — les indéfinis)
+- **Text length:** ~170 words ✅
+- **Grammar covered:** Les indéfinis (quelqu'un, chaque, quelques, plusieurs, tout/tous/toutes, aucun)
+- **Learner's unknown words:** "boissons" (1 word)
+- **Assessment:** Phenomonal! Only 1 unknown word. This is highly effective. Moving to **les expressions de temps** (depuis, pendant, pour, il y a, en) in Lesson 30.

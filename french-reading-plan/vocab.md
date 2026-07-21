@@ -575,3 +575,18 @@
 | prudent(e) | careful | 📝 Newly learned |
 | couper | to cut | ✅ Known |
 | le coiffeur | hairdresser | 📝 Newly learned |
+
+## Lesson 29 — "La fête surprise"
+| French | English | Status |
+|--------|---------|--------|
+| la fête | party | ✅ Known |
+| surprise | surprise | ✅ Known |
+| inviter | to invite | ✅ Known |
+| apporter | to bring | ✅ Known |
+| la boisson | drink | 📝 Newly learned |
+| décorer | to decorate | ✅ Known |
+| la tâche | task | ✅ Known |
+| spécifique | specific | ✅ Known |
+| le secret | secret | ✅ Known |
+| s'organiser | to organize | ✅ Known |
+| ensemble | together | ✅ Known |
