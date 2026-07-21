@@ -227,3 +227,9 @@ Use this file to review new words you've encountered in each lesson.
 | # | French | English | Example from passage |
 |---|--------|---------|---------------------|
 | 1 | **suivre → en suivant** | to follow → while/by following | *en **suivant** une nouvelle recette* |
+
+---
+
+## Lesson 24 — "Pourquoi j'aime les langues"
+
+*No unknown words!* 🎉

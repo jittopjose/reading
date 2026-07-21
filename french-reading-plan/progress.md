@@ -167,3 +167,10 @@
 - **Grammar covered:** Le gérondif (en + participe présent)
 - **Learner's unknown words:** "en suivant" (1 word — *suivre* in gérondif)
 - **Assessment:** Only 1 unknown word. Very consistent comprehension. Moving to **les connecteurs logiques** in Lesson 24.
+
+## Lesson 24 — 2026-07-16
+- **Passage:** "Pourquoi j'aime les langues" (language learning — connecteurs logiques)
+- **Text length:** ~170 words ✅
+- **Grammar covered:** Les connecteurs logiques (donc, cependant, en effet, par contre, etc.)
+- **Learner's unknown words:** None! 🎉
+- **Assessment:** **First lesson with zero unknown words.** Excellent comprehension at this level. You are ready for more challenging content. Moving to **la voix passive** in Lesson 25.

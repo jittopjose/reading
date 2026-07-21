@@ -502,3 +502,18 @@
 | l'effort (m) | effort | ✅ Known |
 | obtenir | to obtain, get | ✅ Known |
 | le résultat | result | ✅ Known |
+
+## Lesson 24 — "Pourquoi j'aime les langues"
+| French | English | Status |
+|--------|---------|--------|
+| la langue | language | ✅ Known |
+| permettre | to allow, permit | ✅ Known |
+| communiquer | to communicate | ✅ Known |
+| la personne | person | ✅ Known |
+| local(e) | local | ✅ Known |
+| demander | to require | ✅ Known |
+| patient(e) | patient | ✅ Known |
+| motivant(e) | motivating | ✅ Known |
+| la ressource | resource | ✅ Known |
+| ouvrir | to open | ✅ Known |
+| la porte | door | ✅ Known |
