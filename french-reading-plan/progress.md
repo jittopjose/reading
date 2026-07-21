@@ -197,3 +197,10 @@
 - **Learner's unknown words:** "je sois", "j'aie", "touchant", "dise", "aventure" (5 words)
 - **Note:** "sois" and "aie" are subjunctive forms of être/avoir. "dise" is subjunctive of dire. These are pattern recognition issues.
 - **Assessment:** 5 words including subjunctive forms. Format change: Starting Lesson 28, each lesson will begin with a **vocabulary review** (recent unknown words from last lesson) and end with a **visible progress assessment**.
+
+## Lesson 28 — 2026-07-16
+- **Passage:** "Au garage" (car repair — faire + infinitif)
+- **Text length:** ~170 words ✅
+- **Grammar covered:** Faire + infinitif (le causatif)
+- **Learner's unknown words:** "emmenée", "prêté", "pneus", "prudent", "coiffeur", "pratique de" (6 words)
+- **Assessment:** 6 words, all concrete nouns/verbs related to cars/repairs. Moving to **les indéfinis** (quelqu'un, quelque chose, chaque, etc.) in Lesson 29.

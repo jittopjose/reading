@@ -273,3 +273,16 @@ Use this file to review new words you've encountered in each lesson.
 | 3 | **touchant(e)** | touching | *Le fait que vous pensiez à moi est **touchant**.* |
 | 4 | **dise** | I say (subjunctive of dire) | *Sans que je le **dise*** |
 | 5 | **l'aventure (f)** | adventure | *je suis prêt pour l'**aventure*** |
+
+---
+
+## Lesson 28 — "Au garage"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **emmener** (emmenée) | to take, bring (someone) | *je l'ai **emmenée** au garage* |
+| 2 | **prêter** (prêté) | to lend | *j'ai **prêté** ma voiture à mon frère* |
+| 3 | **le pneu** | tire | *vérifier les **pneus*** |
+| 4 | **prudent(e)** | careful | *sois **prudent*** |
+| 5 | **le coiffeur** | hairdresser | *chez mon **coiffeur** habituel* |
+| 6 | **pratique** (+ de + inf.) | practical (to do) | *il est **pratique** de faire faire* |

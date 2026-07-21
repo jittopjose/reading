@@ -561,3 +561,17 @@
 | connaître | to know, be familiar with | ✅ Known |
 | nerveux (-euse) | nervous | ✅ Known |
 | l'aventure (f) | adventure | 📝 Newly learned |
+
+## Lesson 28 — "Au garage"
+| French | English | Status |
+|--------|---------|--------|
+| le garage | garage | ✅ Known |
+| le mécanicien | mechanic | ✅ Known |
+| le moteur | engine | ✅ Known |
+| réparer | to repair | ✅ Known |
+| payer | to pay | ✅ Known |
+| prêter | to lend | 📝 Newly learned |
+| le pneu | tire | 📝 Newly learned |
+| prudent(e) | careful | 📝 Newly learned |
+| couper | to cut | ✅ Known |
+| le coiffeur | hairdresser | 📝 Newly learned |
