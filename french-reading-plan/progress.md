@@ -174,3 +174,10 @@
 - **Grammar covered:** Les connecteurs logiques (donc, cependant, en effet, par contre, etc.)
 - **Learner's unknown words:** None! 🎉
 - **Assessment:** **First lesson with zero unknown words.** Excellent comprehension at this level. You are ready for more challenging content. Moving to **la voix passive** in Lesson 25.
+
+## Lesson 25 — 2026-07-16
+- **Passage:** "La fabrication du chocolat" (chocolate-making — voix passive)
+- **Text length:** ~170 words ✅
+- **Grammar covered:** La voix passive (être + past participle)
+- **Learner's unknown words:** "à partir de", "fèves", "récoltées", "Ivoire", "séchées", "pâte", "mélangée", "amateurs", "saveur", "intense", "emballage", "emballées" (12 words)
+- **Assessment:** 12 words — vocabulary was too technical/specialized. Need to return to general everyday vocabulary. Moving to **les pronoms possessifs** in Lesson 26 with simpler vocabulary.

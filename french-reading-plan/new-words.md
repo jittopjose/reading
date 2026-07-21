@@ -233,3 +233,22 @@ Use this file to review new words you've encountered in each lesson.
 ## Lesson 24 — "Pourquoi j'aime les langues"
 
 *No unknown words!* 🎉
+
+---
+
+## Lesson 25 — "La fabrication du chocolat"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **à partir de** | from, using | *fabriqué **à partir** des fèves de cacao* |
+| 2 | **la fève** | bean | *des **fèves** de cacao* |
+| 3 | **récolter** | to harvest | *Ces fèves sont **récoltées** dans les pays tropicaux* |
+| 4 | **la Côte d'Ivoire** | Ivory Coast | *comme la **Côte d'Ivoire** ou le Brésil* |
+| 5 | **sécher** | to dry | *les fèves sont **séchées** au soleil* |
+| 6 | **la pâte** | paste, dough | *transformées en **pâte** de cacao* |
+| 7 | **mélanger** | to mix | *Cette pâte est **mélangée** avec du sucre* |
+| 8 | **l'amateur** (m) | lover, enthusiast | *préféré par les **amateurs** de saveur intense* |
+| 9 | **la saveur** | flavor | ***saveur** intense* |
+| 10 | **intense** | intense | *saveur **intense*** |
+| 11 | **l'emballage** (m) | packaging | *avant l'**emballage*** |
+| 12 | **emballer** | to wrap, pack | *les tablettes sont **emballées*** |

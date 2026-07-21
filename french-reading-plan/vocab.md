@@ -517,3 +517,25 @@
 | la ressource | resource | ✅ Known |
 | ouvrir | to open | ✅ Known |
 | la porte | door | ✅ Known |
+
+## Lesson 25 — "La fabrication du chocolat"
+| French | English | Status |
+|--------|---------|--------|
+| la fabrication | manufacturing | ✅ Known |
+| la fève | bean | 📝 Newly learned |
+| le cacao | cocoa | ✅ Known |
+| récolter | to harvest | 📝 Newly learned |
+| sécher | to dry | 📝 Newly learned |
+| l'usine (f) | factory | ✅ Known |
+| transformer | to transform, process | ✅ Known |
+| la pâte | paste, dough | 📝 Newly learned |
+| mélanger | to mix | 📝 Newly learned |
+| l'emballage (m) | packaging | 📝 Newly learned |
+| la tablette | bar (of chocolate) | ✅ Known |
+| emballer | to wrap, pack | 📝 Newly learned |
+| envoyer | to send | ✅ Known |
+| inventer | to invent | ✅ Known |
+| apprécier | to appreciate | ✅ Known |
+| l'amateur (m) | lover, enthusiast | 📝 Newly learned |
+| la saveur | flavor | 📝 Newly learned |
+| intense | intense | 📝 Newly learned |
