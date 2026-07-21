@@ -539,3 +539,15 @@
 | l'amateur (m) | lover, enthusiast | 📝 Newly learned |
 | la saveur | flavor | 📝 Newly learned |
 | intense | intense | 📝 Newly learned |
+
+## Lesson 26 — "À qui est ce sac ?"
+| French | English | Status |
+|--------|---------|--------|
+| le contrôleur | ticket inspector | ✅ Known |
+| soudain | suddenly | ✅ Known |
+| le siège | seat | 📝 Newly learned |
+| la dame | lady | ✅ Known |
+| revenir | to come back | ✅ Known |
+| laisser | to leave (behind) | ✅ Known |
+| les toilettes (f) | restroom | ✅ Known |
+| heureusement | fortunately | ✅ Known |

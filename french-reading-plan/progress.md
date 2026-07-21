@@ -181,3 +181,11 @@
 - **Grammar covered:** La voix passive (être + past participle)
 - **Learner's unknown words:** "à partir de", "fèves", "récoltées", "Ivoire", "séchées", "pâte", "mélangée", "amateurs", "saveur", "intense", "emballage", "emballées" (12 words)
 - **Assessment:** 12 words — vocabulary was too technical/specialized. Need to return to general everyday vocabulary. Moving to **les pronoms possessifs** in Lesson 26 with simpler vocabulary.
+
+## Lesson 26 — 2026-07-16
+- **Passage:** "À qui est ce sac ?" (train scenario — pronoms possessifs)
+- **Text length:** ~170 words ✅
+- **Grammar covered:** Les pronoms possessifs (le mien, le tien, le sien, etc.)
+- **Learner's unknown words:** "siège", "non plus" (2 words)
+- **Assessment:** Only 2 unknown words. Back to good comprehension with simpler vocab.
+- **Note:** "Non plus" = "neither / not either" — will follow up with **aussi / non plus** in future lesson. Moving to **le subjonctif (approfondissement)** in Lesson 27.

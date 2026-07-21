@@ -252,3 +252,12 @@ Use this file to review new words you've encountered in each lesson.
 | 10 | **intense** | intense | *saveur **intense*** |
 | 11 | **l'emballage** (m) | packaging | *avant l'**emballage*** |
 | 12 | **emballer** | to wrap, pack | *les tablettes sont **emballées*** |
+
+---
+
+## Lesson 26 — "À qui est ce sac ?"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **le siège** | seat | *un sac sur le **siège*** |
+| 2 | **non plus** | neither / not either | *Ce n'est pas le sien **non plus**.* |
