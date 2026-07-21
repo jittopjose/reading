@@ -551,3 +551,13 @@
 | laisser | to leave (behind) | ✅ Known |
 | les toilettes (f) | restroom | ✅ Known |
 | heureusement | fortunately | ✅ Known |
+
+## Lesson 27 — "Avant le départ"
+| French | English | Status |
+|--------|---------|--------|
+| le vol | flight | ✅ Known |
+| toucher | to touch | ✅ Known |
+| touchant(e) | touching | 📝 Newly learned |
+| connaître | to know, be familiar with | ✅ Known |
+| nerveux (-euse) | nervous | ✅ Known |
+| l'aventure (f) | adventure | 📝 Newly learned |

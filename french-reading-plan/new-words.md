@@ -261,3 +261,15 @@ Use this file to review new words you've encountered in each lesson.
 |---|--------|---------|---------------------|
 | 1 | **le siège** | seat | *un sac sur le **siège*** |
 | 2 | **non plus** | neither / not either | *Ce n'est pas le sien **non plus**.* |
+
+---
+
+## Lesson 27 — "Avant le départ"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **je sois** | I am (subjunctive of être) | *Mes parents veulent que je **sois** à l'aéroport.* |
+| 2 | **j'aie** | I have (subjunctive of avoir) | *Mon père doute que j'**aie** tout préparé.* |
+| 3 | **touchant(e)** | touching | *Le fait que vous pensiez à moi est **touchant**.* |
+| 4 | **dise** | I say (subjunctive of dire) | *Sans que je le **dise*** |
+| 5 | **l'aventure (f)** | adventure | *je suis prêt pour l'**aventure*** |

@@ -189,3 +189,11 @@
 - **Learner's unknown words:** "siège", "non plus" (2 words)
 - **Assessment:** Only 2 unknown words. Back to good comprehension with simpler vocab.
 - **Note:** "Non plus" = "neither / not either" — will follow up with **aussi / non plus** in future lesson. Moving to **le subjonctif (approfondissement)** in Lesson 27.
+
+## Lesson 27 — 2026-07-16
+- **Passage:** "Avant le départ" (airport — subjonctif approfondissement)
+- **Text length:** ~170 words ✅
+- **Grammar covered:** Le subjonctif (avant que, pour que, sans que, à moins que, il est dommage que, etc.)
+- **Learner's unknown words:** "je sois", "j'aie", "touchant", "dise", "aventure" (5 words)
+- **Note:** "sois" and "aie" are subjunctive forms of être/avoir. "dise" is subjunctive of dire. These are pattern recognition issues.
+- **Assessment:** 5 words including subjunctive forms. Format change: Starting Lesson 28, each lesson will begin with a **vocabulary review** (recent unknown words from last lesson) and end with a **visible progress assessment**.
