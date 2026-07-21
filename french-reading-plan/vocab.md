@@ -491,3 +491,14 @@
 | le métier | job, profession | 📝 Newly learned |
 | si | if / whether | ✅ Known |
 | voici | here is | ✅ Known |
+
+## Lesson 23 — "Une journée productive"
+| French | English | Status |
+|--------|---------|--------|
+| productif (-ive) | productive | ✅ Known |
+| l'énergie (f) | energy | ✅ Known |
+| l'équipe (f) | team | ✅ Known |
+| la vidéo | video | ✅ Known |
+| l'effort (m) | effort | ✅ Known |
+| obtenir | to obtain, get | ✅ Known |
+| le résultat | result | ✅ Known |

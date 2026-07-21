@@ -219,3 +219,11 @@ Use this file to review new words you've encountered in each lesson.
 | # | French | English | Example from passage |
 |---|--------|---------|---------------------|
 | 1 | **le métier** | job, profession | *elle aimait beaucoup son nouveau **métier*** |
+
+---
+
+## Lesson 23 — "Une journée productive"
+
+| # | French | English | Example from passage |
+|---|--------|---------|---------------------|
+| 1 | **suivre → en suivant** | to follow → while/by following | *en **suivant** une nouvelle recette* |

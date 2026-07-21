@@ -160,3 +160,10 @@
 - **Grammar covered:** Le discours indirect (reported speech — tense changes, si for questions)
 - **Learner's unknown words:** "métier" (1 word)
 - **Assessment:** Only 1 unknown word. Excellent with 170-word text. Moving to **le gérondif** (en + présent participe) in Lesson 23.
+
+## Lesson 23 — 2026-07-16
+- **Passage:** "Une journée productive" (productive day — gérondif)
+- **Text length:** ~165 words ✅
+- **Grammar covered:** Le gérondif (en + participe présent)
+- **Learner's unknown words:** "en suivant" (1 word — *suivre* in gérondif)
+- **Assessment:** Only 1 unknown word. Very consistent comprehension. Moving to **les connecteurs logiques** in Lesson 24.
